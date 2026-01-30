@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_calendar"
+        android:title="日历"
+        android:icon="@drawable/ic_calendar" />
+    <item
+        android:id="@+id/nav_alltodo"
+        android:title="任务"
+        android:icon="@drawable/ic_checklist" />
+    <item
+        android:id="@+id/nav_schedule"
+        android:title="课程表"
+        android:icon="@drawable/ic_school" />
+    <item
+        android:id="@+id/nav_plant"
+        android:title="植物"
+        android:icon="@drawable/ic_plant" />
+    <item
+        android:id="@+id/nav_ai"
+        android:icon="@drawable/ic_smart_toy"
+        android:title="AI" />
+
+</menu>
